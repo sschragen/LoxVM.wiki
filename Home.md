@@ -6,4 +6,4 @@
 * Motherboard
 * Devices
 * Device
-* [Console](url)
+* [Console](ClassConsole)
