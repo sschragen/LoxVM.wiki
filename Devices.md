@@ -1,4 +1,4 @@
-## Overview
+``## Overview
 The Devices class handles a list of device
 
 ### Methods :
@@ -32,7 +32,9 @@ var led = StructureDiode(ledList[0]);
 
 led.SetColor (Color.Blue);
 
-
+```shell
+$ git clone https://github.com/binkley/wiki-docs.git --recurse-submodules
+```
 
 fun Start()
 {
