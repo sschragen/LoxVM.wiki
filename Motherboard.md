@@ -1,9 +1,6 @@
 ## Overview
 The Motherboard class serves information about the connected devices 
 
-### Members :
-> none
-
 ### Methods :
 <_number_> Count();
 > Returns the amount of connected devices on the Network
@@ -30,3 +27,6 @@ Print ();
 
 <_number_> Hash (<_string_>);
 > 
+
+### Example:
+> none
