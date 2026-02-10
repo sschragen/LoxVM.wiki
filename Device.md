@@ -5,21 +5,21 @@ The Device class handles one device
 init(<number>);
 > Returns the amount of connected devices on the Network
 
-ToString ();
+<_string_> ToString ();
 > Prints a litte text on the compter display about the connected devices
 > 
 
-<_string_> GetName ();
+<DeviceName:_string_> GetName ();
 > 
 > 
 
-<_string_> GetType();
+<LogicType:<_string_> GetType();
 > 
 
-<_number_> GetLogic(<_string_>);
+<Value:<_number_> GetLogic(LogicType:<_string_>);
 > 
 
-SetLogic(<_string_>,<_number_>);
+SetLogic(LogicType:<_string_>,<Value:<_number_>);
 > 
 
 <_number_> TotalSlots();
