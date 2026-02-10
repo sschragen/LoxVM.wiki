@@ -29,4 +29,18 @@ Print ();
 > 
 
 ### Example:
-> none
+#### Blink.lox
+```shell
+Console.Clear();
+var ledList = Motherboard.GetDevicesByTypeName("StructureDiode","LED");
+
+ledList.SetLogic("Color",0); //blue
+ledList.SetLogic("On",1); 
+loop
+{
+   sleep (1); // 1 second
+   ledList[0].SetLogic("On",0);
+   sleep (1); // 1 second
+   ledList[0].SetLogic("On",1);
+}
+```
