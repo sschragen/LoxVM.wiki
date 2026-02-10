@@ -11,15 +11,21 @@ Print ();
 > Prints a litte text on the compter display about the connected devices
 > 
 
-> <_Device_> GetDevice (<_number_>);
+<_[Device](Device)_> GetDevice (<_number_>);
 > 
-> <_Devices_> GetDevicesByName (<_string_>);
 > 
-> <_Devices_> GetDevicesByType (<_string_>);
+
+<_[Devices](Devices)_> GetDevicesByName (<_string_>);
 > 
-> <_Devices_> GetDevicesByTypeName (<_string_>,<_string_>);
+
+<_[Devices](Devices)_> GetDevicesByType (<_string_>);
 > 
-> <_Devices_> GetAllDevices ();
+
+<_[Devices](Devices)_> GetDevicesByTypeName (<_string_>,<_string_>);
 > 
-> <_number_> Hash (<_string_>);
+
+<_[Devices](Devices)_> GetAllDevices ();
+> 
+
+<_number_> Hash (<_string_>);
 > 
