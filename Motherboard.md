@@ -8,7 +8,7 @@
 > 
 > Print (_string_);
 > 
-> _Device_ GetDevice (<_number_>);
+> _<Device>_ GetDevice (_<number>_);
 > 
 > _Devices_ GetDevicesByName (_string_);
 > 
