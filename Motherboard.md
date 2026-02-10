@@ -5,11 +5,11 @@
 
 ### Methods :
 > <_number_> Count();
-> _Returns the amount of connected devices on the Network_
+> Returns the amount of connected devices on the Network
 > 
 
 > Print ();
-> _Prints a litte text on the compter display about the connected devices_
+> Prints a litte text on the compter display about the connected devices
 > 
 
 > <_Device_> GetDevice (<_number_>);
