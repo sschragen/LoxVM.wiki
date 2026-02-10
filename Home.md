@@ -9,7 +9,7 @@ The LoxMotherboard is manufactured at the electronics printer an inserted to a c
 Select your Script with the dropdownbox and start it.
 
 ## Scripts and Folders
-Programs and Libraries reside in %%
+Programs and Libraries reside in %userdata%\Documents\My Games\Stationeers\scripts\Lox.
 Programs shown in the dropdown have an extension '.lox' and libraries (not shown) '.loxlib'
 
 ## Special Functions
