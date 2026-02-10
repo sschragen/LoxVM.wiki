@@ -25,6 +25,6 @@ Programs shown in the dropdown have an extension '.lox' and libraries (not shown
 
 ## Predefined Classes
 * [Motherboard](Motherboard)
-* [Devices](Devices)
+* [DeviceList](DeviceList)
 * [Device](Device)
 * [Console](Console)
