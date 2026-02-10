@@ -6,7 +6,7 @@
 ### Methods :
 > Count();
 > 
-> Print (_string_);
+> Print ();
 > 
 > <_Device_> GetDevice (<_number_>);
 > 
