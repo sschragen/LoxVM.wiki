@@ -6,6 +6,7 @@
 ### Methods :
 <_number_> Count();
 > Returns the amount of connected devices on the Network
+> 
 > `scds`
 
 > Print ();
