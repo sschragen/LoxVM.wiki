@@ -4,7 +4,7 @@
 > none
 
 ### Methods :
-> <_number_> Count();
+<_number_> Count();
 > Returns the amount of connected devices on the Network
 > 
 
