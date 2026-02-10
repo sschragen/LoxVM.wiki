@@ -3,7 +3,7 @@
 
 ## Predefined Classes
 
-* Motherboard
+* [Motherboard](Motherboard)
 * Devices
 * Device
-* [Console](ClassConsole)
+* [Console](Console)
