@@ -8,7 +8,7 @@ The LoxMotherboard is manufactured at the electronics printer an inserted to a c
 ![alt](url)
 Select your Script with the dropdownbox and start it.
 
-## Scripts an Folders
+## Scripts and Folders
 Programs and Libraries reside in %%
 Programs shown in the dropdown have an extension '.lox' and libraries (not shown) '.loxlib'
 
