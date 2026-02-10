@@ -21,11 +21,26 @@ SetLogic(LogicType:<_string_>,<Value:<_number_>);
 
 ### Example:
 > none
- 
+## StrctureDiode.loxlib
 
-               (ClassTypeCompilette.InitMethodName.String, Value.New(InitInstance, 1, 0)),
+## <<<<test.lox 
+using "StructureDiode";
 
-                (nameof(Add), Value.New(Add, 1, 1)),
+var ledList = Motherboard.GetDevicesByName ("LED");
+print (l.ToString());
+var led = StructureDiode(ledList[0]);
 
-                (nameof(SetLogic), Value.New(SetLogic, 1, 2)),
-                (nameof(GetLogic), Value.New(GetLogic, 1, 2))
+led.SetColor (Color.Blue);
+
+
+
+fun Start()
+{
+  Console.Log("Start called");
+  led.On();
+  sleep (3);
+  led.Off();
+  sleep (5);
+  led.On();
+  Console.Log("Start done");
+}
