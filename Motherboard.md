@@ -1,4 +1,5 @@
-## Class : Motherboard
+## Overview
+The Motherboard class serves information about the connected devices 
 
 ### Members :
 > none
