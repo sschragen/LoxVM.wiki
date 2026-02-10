@@ -12,6 +12,12 @@ Select your Script with the dropdownbox and start it.
 Programs and Libraries reside in %userdata%\Documents\My Games\Stationeers\scripts\Lox.
 Programs shown in the dropdown have an extension '.lox' and libraries (not shown) '.loxlib'
 
+## Improvements to the original uLox
+* yield
+* sleep
+* mixin in Class declation
+
+
 ## Special Functions
 * Start()
 * Update()
