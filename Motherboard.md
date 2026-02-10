@@ -36,7 +36,8 @@ var ledList = Motherboard.GetDevicesByTypeName("StructureDiode","LED");
 
 ledList.SetLogic("Color",0); //blue
 ledList.SetLogic("On",1); 
-loop
+var i;
+for (i=1;i<20;i = i +1)
 {
    sleep (1); // 1 second
    ledList[0].SetLogic("On",0);
