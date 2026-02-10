@@ -4,7 +4,7 @@
 > none
 
 ### Methods :
-> Count();
+> <_number_> Count();
 > 
 > Print ();
 > 
