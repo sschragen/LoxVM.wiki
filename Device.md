@@ -1,13 +1,35 @@
+## Overview
+The Device class handles one device
 
+### Methods :
+init(<number>);
+> Returns the amount of connected devices on the Network
 
-(ClassTypeCompilette.InitMethodName.String, Value.New(InitInstance, 1, 1)),
-(nameof (ToString), Value.New(ToString, 1, 0)),
-(nameof(GetName), Value.New(GetName, 1, 0)),
-(nameof(GetType), Value.New(GetType, 1, 0)),
-(nameof(GetLogic), Value.New(GetLogic, 1, 1)),
-(nameof(SetLogic), Value.New(SetLogic, 1, 2)),
-(nameof(TotalSlots), Value.New(TotalSlots, 1,0)),
-(nameof(ReadSlotType), Value.New(ReadSlotType, 1, 1)),
-(nameof(ReadSlot), Value.New(ReadSlot, 1, 2)),
-(nameof(GetTarget), Value.New(GetTarget,1,0)),
-(nameof(CheatSeed), Value.New(CheatSeed,0,1))
+ToString ();
+> Prints a litte text on the compter display about the connected devices
+> 
+
+<_string_> GetName ();
+> 
+> 
+
+<_string_> GetType();
+> 
+
+<_number_> GetLogic(<_string_>);
+> 
+
+SetLogic(<_string_>,<_number_>);
+> 
+
+<_number_> TotalSlots();
+> 
+<_string_> ReadSlotType(_SlotNo_);
+> 
+<_number_> ReadSlot(_SlotNo_,_string_);
+> 
+<_[Device](Device)_> GetTarget();
+> 
+
+### Example:
+> none
