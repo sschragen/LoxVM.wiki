@@ -16,7 +16,7 @@ Clear();
 <LogicType:<_string_> GetType();
 > 
 
-<Value:<_number_> GetLogic(LogicType:<_string_>);
+<Value:<_number_> GetLogic(LogicType:<_string_>,_batchMode_:<_number_>);
 > 
 
 SetLogic(LogicType:<_string_>,<Value:<_number_>);
