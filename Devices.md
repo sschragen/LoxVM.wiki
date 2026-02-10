@@ -23,7 +23,8 @@ SetLogic(LogicType:<_string_>,<Value:<_number_>);
 > none
 ## StrctureDiode.loxlib
 
-## <<<<test.lox 
+## test.lox 
+```shell
 using "StructureDiode";
 
 var ledList = Motherboard.GetDevicesByName ("LED");
@@ -32,9 +33,7 @@ var led = StructureDiode(ledList[0]);
 
 led.SetColor (Color.Blue);
 
-```shell
-$ git clone https://github.com/binkley/wiki-docs.git --recurse-submodules
-```
+
 
 fun Start()
 {
@@ -46,3 +45,4 @@ fun Start()
   led.On();
   Console.Log("Start done");
 }
+```
