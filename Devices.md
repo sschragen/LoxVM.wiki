@@ -13,9 +13,6 @@ Clear();
 > Clears the liist
 > 
 
-<LogicType:<_string_> GetType();
-> 
-
 <Value:<_number_> GetLogic(LogicType:<_string_>,_batchMode_:<_number_>);
 > 
 
