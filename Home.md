@@ -1,8 +1,22 @@
 # Welcome to the LoxVM wiki!
 ***
+## General
+Based on the Book 'Crafting Interpreters' and the implementation uLox by Steve Halliwell,
+i developed this Motherboard for Stationeers.
+
+The LoxMotherboard is manufactured at the electronics printer an inserted to a computer
+Select your Script with the dropdownbox and start it.
+
+## Scripts an Folders
+Programs and Libraries reside in %%
+Programs shown in the dropdown have an extension '.lox' and libraries (not shown) '.loxlib'
+
+## Special Functions
+
+### Start()
+### Update()
 
 ## Predefined Classes
-
 * [Motherboard](Motherboard)
 * Devices
 * Device
