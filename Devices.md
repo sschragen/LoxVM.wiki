@@ -22,15 +22,6 @@ Clear();
 SetLogic(LogicType:<_string_>,<Value:<_number_>);
 > 
 
-<_number_> TotalSlots();
-> 
-<_string_> ReadSlotType(_SlotNo_);
-> 
-<_number_> ReadSlot(_SlotNo_,_string_);
-> 
-<_[Device](Device)_> GetTarget();
-> 
-
 ### Example:
 > none
  
