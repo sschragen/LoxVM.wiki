@@ -13,16 +13,16 @@ Print ();
 > 
 > 
 
-<_[Devices](Devices)_> GetDevicesByName (<_string_>);
+<_[DeviceList](Devices)_> GetDevicesByName (<_string_>);
 > 
 
-<_[Devices](Devices)_> GetDevicesByType (<_string_>);
+<_[DeviceList](Devices)_> GetDevicesByType (<_string_>);
 > 
 
-<_[Devices](Devices)_> GetDevicesByTypeName (<_string_>,<_string_>);
+<_[DeviceList](Devices)_> GetDevicesByTypeName (<_string_>,<_string_>);
 > 
 
-<_[Devices](Devices)_> GetAllDevices ();
+<_[DeviceList](Devices)_> GetAllDevices ();
 > 
 
 <_number_> Hash (<_string_>);
