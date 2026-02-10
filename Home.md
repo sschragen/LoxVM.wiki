@@ -6,4 +6,4 @@
 * Motherboard
 * Devices
 * Device
-* [Console](wiki:Class Console)
+[Console](wiki:Class Console)
