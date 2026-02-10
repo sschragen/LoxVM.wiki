@@ -4,9 +4,9 @@
 > none
 
 ### Methods :
-<_number_> Count();
+> <_number_> Count();
 > Returns the amount of connected devices on the Network
-> 
+> `scds`
 
 > Print ();
 > Prints a litte text on the compter display about the connected devices
