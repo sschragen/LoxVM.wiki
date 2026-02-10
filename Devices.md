@@ -22,7 +22,17 @@ SetLogic(LogicType:<_string_>,<Value:<_number_>);
 ### Example:
 > none
 ## StrctureDiode.loxlib
+```shell
+using "IDevices","IOnOff","IColor","ILock";
 
+class StructureDiode : IDevice
+{
+  mixin 
+    IOnOff,
+    IColor,
+    ILock;
+}
+```
 ## test.lox 
 ```shell
 using "StructureDiode";
@@ -30,11 +40,7 @@ using "StructureDiode";
 var ledList = Motherboard.GetDevicesByName ("LED");
 print (l.ToString());
 var led = StructureDiode(ledList[0]);
-
 led.SetColor (Color.Blue);
-
-
-
 fun Start()
 {
   Console.Log("Start called");
